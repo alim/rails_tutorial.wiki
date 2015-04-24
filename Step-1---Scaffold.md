@@ -5,11 +5,9 @@ The first tutorial will focus on getting basic application scaffold built. Gener
 To get this part of the tutorial working we need the perform the following steps:
 
 1. Create the application.
-
     rails new rails_tutorial
 
 1. Verify that the application and webserver are generated properly.
-
     cd rails_tutorial
     rails server
 
