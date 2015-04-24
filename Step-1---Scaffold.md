@@ -6,11 +6,11 @@ To get this part of the tutorial working we need the perform the following steps
 
 1. Create the application.
     
-    rails new rails_tutorial
+     rails new rails_tutorial
     
 1. Verify that the application and webserver are generated properly.
     
-    cd rails_tutorial
-    rails server
+     cd rails_tutorial
+     rails server
     
 1. Open your browser to http://localhost:3000. The browser should show the "Welcome Aboard" message. Once you see that that you can shutdown the server with a Ctrl-C in your terminal window.
