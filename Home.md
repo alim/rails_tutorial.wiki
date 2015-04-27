@@ -11,3 +11,5 @@ You should install the following on your system:
 * [Code School Rails for Zombies](https://www.codeschool.com/courses/rails-for-zombies-redux)
 * [Code Academy HTML & CSS Track](http://www.codecademy.com/en/tracks/web)
 * [Rails Foundation Zurb Introduction](http://railscasts.com/episodes/417-foundation)
+* [Foundation Zurb Site](http://foundation.zurb.com/)
+* [Boostrap - alternate adaptive UI framework](http://getbootstrap.com/)
